@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+
+# Virtual environment
+.venv/
+
+# uv
+uv.lock
+
+# Training artifacts
+checkpoints/
+*.chkpt
+
+# Logs & plots
+*.csv
+*.json
+training_overview.png
+
+# Videos & recordings
+*.mp4
+*.gif
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS
+Thumbs.db
+Desktop.ini
+.DS_Store

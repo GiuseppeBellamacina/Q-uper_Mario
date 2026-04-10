@@ -1,0 +1,49 @@
+[project]
+name = "q-uper-mario"
+version = "0.2.0"
+description = "Dueling Double DQN agent that learns to play Super Mario Bros with progressive levels"
+requires-python = ">=3.10"
+dependencies = [
+    "torch>=2.0",
+    "torchvision>=0.15",
+    "numpy<2",
+    "gym==0.26.2",
+    "gym-super-mario-bros==7.4.0",
+    "nes-py>=8.2.1",
+    "tensordict>=0.3",
+    "torchrl>=0.3",
+    "matplotlib>=3.7",
+    "Pillow>=9.0",
+    "imageio[ffmpeg]>=2.31",
+]
+
+[project.optional-dependencies]
+dev = ["ipykernel", "jupyter"]
+
+[project.scripts]
+mario-train = "train:main"
+mario-train-fast = "train_fast:main"
+mario-train-live = "train_live:main"
+mario-watch = "watch:main"
+mario-evaluate = "evaluate:main"
+mario-record = "record_video:main"
+mario-plot = "plot_metrics:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+include = ["src/**"]
+
+[tool.uv]
+index-url = "https://pypi.org/simple"
+
+[[tool.uv.index]]
+name = "pytorch-cu130"
+url = "https://download.pytorch.org/whl/cu130"
+explicit = true
+
+[tool.uv.sources]
+torch = { index = "pytorch-cu130" }
+torchvision = { index = "pytorch-cu130" }
