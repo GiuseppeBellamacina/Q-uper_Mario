@@ -25,6 +25,9 @@ training_overview.png
 *.mp4
 *.gif
 
+# Exception for assets
+!assets/**
+
 # Jupyter
 .ipynb_checkpoints/
 
