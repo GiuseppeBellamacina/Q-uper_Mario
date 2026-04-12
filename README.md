@@ -6,6 +6,12 @@ A **Dueling Double DQN** agent that learns to play Super Mario Bros from scratch
 ![PyTorch](https://img.shields.io/badge/PyTorch-2.0+-red)
 ![License](https://img.shields.io/badge/License-MIT-green)
 
+## Demo
+
+| **World 1-1**                             | **World 1-4**                             |
+| ----------------------------------------- | ----------------------------------------- |
+| ![Playing world 1-1](assets/mario1-1.gif) | ![Playing world 1-4](assets/mario1-4.gif) |
+
 ## Features
 
 - **Dueling Double DQN** — separate Value and Advantage streams for better Q-value estimation
@@ -18,7 +24,7 @@ A **Dueling Double DQN** agent that learns to play Super Mario Bros from scratch
 
 ## Project Structure
 
-```
+```text
 Q-uper Mario/
 ├── src/
 │   ├── agent.py          # Mario agent (Dueling DDQN + replay buffer)
