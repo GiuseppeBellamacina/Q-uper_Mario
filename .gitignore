@@ -16,6 +16,7 @@ checkpoints/
 *.chkpt
 
 # Logs & plots
+logs/
 *.csv
 *.json
 training_overview.png
