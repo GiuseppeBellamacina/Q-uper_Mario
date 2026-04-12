@@ -8,9 +8,16 @@ A **Dueling Double DQN** agent that learns to play Super Mario Bros from scratch
 
 ## Demo
 
-| **World 1-1**                             | **World 1-4**                             |
-| ----------------------------------------- | ----------------------------------------- |
-| ![Playing world 1-1](assets/mario1-1.gif) | ![Playing world 1-4](assets/mario1-4.gif) |
+<table>
+  <tr>
+    <th>World 1-1</th>
+    <th>World 1-4</th>
+  </tr>
+  <tr>
+    <td><img src="assets/mario1-1.gif" width="350" /></td>
+    <td><img src="assets/mario1-4.gif" width="350" /></td>
+  </tr>
+</table>
 
 ## Features
 
